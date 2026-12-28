@@ -1,0 +1,12 @@
+[package]
+name = "matfish"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Clean-room pure-Rust UCI chess engine with quantized SCReLU NNUE and self-certifying endgame tablebases"
+keywords = ["chess", "uci", "engine", "nnue", "tablebase"]
+categories = ["games", "algorithms"]
+readme = "../../README.md"
+
+[dependencies]
+matfish-tb = { path = "../matfish-tb" }

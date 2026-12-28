@@ -1,0 +1,33 @@
+# Rust build artifacts
+/target/
+target_native/
+**/*.rs.bk
+*.pdb
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+
+# Training datasets and temporary outputs (large generated files)
+crates/matfish/data/*.tsv
+crates/matfish/data/*.jsonl
+crates/matfish/data/*.npz
+crates/matfish/data/*.pt
+crates/matfish/data/*.pth
+
+# Local benchmark baselines and external engines
+bench_baselines/
+stockfish*
+
+# OS / editor files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.vscode/
+.idea/
