@@ -3,6 +3,7 @@ name = "matfish-tb"
 version.workspace = true
 edition.workspace = true
 license.workspace = true
+repository.workspace = true
 description = "Clean-room pure-Rust self-certifying retrograde endgame tablebase solver and O(1) lookup library"
 keywords = ["chess", "tablebase", "endgame", "retrograde"]
 categories = ["games", "algorithms"]
